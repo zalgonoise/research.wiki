@@ -1,4 +1,4 @@
-#### Welcome to the research wiki!
+## Welcome to the research wiki!
 
 *A general repository for research topics and deep-dives into topics without an actual end-purpose*
 
