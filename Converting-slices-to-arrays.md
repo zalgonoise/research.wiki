@@ -210,9 +210,9 @@ So the plan to this *unsafe* approach is:
 
 1. Convert the slice to an `unsafe.Pointer`
 2. Convert the pointer to a 3-element-array of `uint` or `int`. This should be perceived as the slice's data structure, which will be referred to as metadata
-  - the first element in this array is the pointer to the backing array
-  - the second element in this array is the underlying array's length
-  - the third element in this array is the slice's capacity value
+    - the first element in this array is the pointer to the backing array
+    - the second element in this array is the underlying array's length
+    - the third element in this array is the slice's capacity value
 3. Extract the first element of the slice's metadata, and convert it to an `unsafe.Pointer`
 4. Have an int constant preemptively defined, so that you can convert this pointer to an array of that length (hardest step in this process)
 5. Work with the array
