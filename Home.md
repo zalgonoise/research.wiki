@@ -13,3 +13,4 @@ ____________
 ## Index
 
 1. [Converting slices to arrays](https://github.com/zalgonoise/research/wiki/Converting-slices-to-arrays)
+2. [Building a secrets store in Go](https://github.com/zalgonoise/research/wiki/Building-a-secrets-store-in-Go)
